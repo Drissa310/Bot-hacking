@@ -2,7 +2,7 @@ from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
 from telegram.ext import Application, CommandHandler, CallbackQueryHandler, MessageHandler, filters, ContextTypes
 import requests
 
-BOT_TOKEN = '8514628542:AAE_VuOOfFm6WoXm9YSNbDvG2MxhPIn5YEc'
+BOT_TOKEN = 8081588539:AAFkXxTQjakysGz3wqYBeqK1SJzBZL4wyHI'
 ADMIN_ID = 6848373878
 
 # Data storage
